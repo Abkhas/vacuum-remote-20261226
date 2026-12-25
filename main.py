@@ -20,24 +20,24 @@ not claiming it was just cleaning):
   7. Empty my dustbin first: I've carried your hair, crumbs and secrets
      for a month, and the remote is my first hostage with bargaining power.
 
-Winner, revised after re-reading against the judge criteria: a cheerful
+Winner, restored as the packet final after duelling: a cheerful
 hostage negotiation only a robot vacuum could open. The happy beep sets
-the oblivious character instantly and the hiding is admitted up front.
-The first draft stacked three ransom demands (empty the dustbin, de-hair
-the brush, stop calling my dock 'the robot toilet'), which padded the
-setup and buried the only real surprise inside a chore list. The revision
-cuts it to one demand plus an apology owed to the dock itself, then lands
-the twist last as its own beat: "It heard that." Now the vacuum is not
-listing chores, it is litigating on behalf of an offended appliance --
-fresher, tighter, and the punchline arrives fast on a first read.
+the oblivious character instantly and the hiding is admitted up front
+as "Great news". Then three ransom demands escalate from ordinary
+maintenance (empty my dustbin, de-hair my brush) to the real grievance
+that only this vacuum would hold: stop calling my dock 'the robot
+toilet.' The chore list is the joke's engine -- each demand is more
+personal than the last, and the final one reframes the hiding as a
+negotiation over dignity, not cleaning. It reads in one breath, lands
+the freshest image last, and needs no explanation.
 """
 
 import os
 
 LINE = (
-    "*happy beep* Great news: I hid the remote! It returns after you "
-    "empty my dustbin and apologize to my dock for calling it "
-    "'the robot toilet.' It heard that."
+    "*happy beep* Great news: I hid the remote! It returns when you "
+    "empty my dustbin, de-hair my brush, and stop calling my dock "
+    "'the robot toilet.'"
 )
 
 
